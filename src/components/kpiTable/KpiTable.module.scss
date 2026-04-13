@@ -1,0 +1,95 @@
+.tableContainer {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+
+  .title {
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 20px;
+  }
+
+  .tableWrapper {
+    overflow-x: auto;
+  }
+
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+
+    th, td {
+      padding: 12px;
+      text-align: left;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    th {
+      background: #f8f9fa;
+      font-weight: 600;
+      color: #555;
+      font-size: 14px;
+    }
+
+    td {
+      color: #666;
+      font-size: 14px;
+    }
+
+    .metric {
+      font-weight: 600;
+      color: #333;
+    }
+
+    .progressCell {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      .progressBar {
+        flex: 1;
+        height: 8px;
+        background: #f0f0f0;
+        border-radius: 4px;
+        overflow: hidden;
+
+        .progressFill {
+          height: 100%;
+          background: linear-gradient(90deg, #667eea, #764ba2);
+          border-radius: 4px;
+          transition: width 0.5s ease;
+        }
+      }
+
+      .progressValue {
+        min-width: 45px;
+        font-size: 12px;
+        font-weight: 600;
+      }
+    }
+
+    .status {
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+      display: inline-block;
+
+      &.achieved {
+        background: rgba(76, 175, 80, 0.1);
+        color: #4CAF50;
+      }
+
+      &.inProgress {
+        background: rgba(33, 150, 243, 0.1);
+        color: #2196F3;
+      }
+
+      &.atRisk {
+        background: rgba(244, 67, 54, 0.1);
+        color: #f44336;
+      }
+    }
+  }
+}

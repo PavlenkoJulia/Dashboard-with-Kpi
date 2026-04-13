@@ -1,0 +1,43 @@
+.header {
+  background: white;
+  padding: 20px 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    .icon {
+      font-size: 32px;
+    }
+
+    h1 {
+      font-size: 28px;
+      color: #333;
+      margin: 0;
+    }
+  }
+
+  .info {
+    .date {
+      color: #666;
+      font-size: 14px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+
+    .logo h1 {
+      font-size: 22px;
+    }
+  }
+}
